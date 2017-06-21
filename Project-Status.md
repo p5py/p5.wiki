@@ -1,7 +1,7 @@
 ## Structure
 
 - [ ] `draw()`
-- [ ] `exit()`
+- [x] `exit()`: Python builtin `exit()`
 - [ ] `loop()`
 - [ ] `noLoop()`
 - [ ] `popStyle()`
@@ -35,20 +35,20 @@
 
 ### Conversion
 
- - [ ] `binary()`
- - [ ] `boolean()`
- - [ ] `byte()`
- - [ ] `char()`
- - [ ] `float()`
- - [ ] `hex()`
- - [ ] `int()`
- - [ ] `str()`
+ - [x] `binary()`: Python `bin()`
+ - [x] `boolean()`: Python `bool()`
+ - [-] `byte()`: There's `str.encode()` to convert a str to a byte string, but for other cases, do we really need this?
+ - [x] `char()`: Python `chr()`
+ - [x] `float()`: Python `float()`
+ - [x] `hex()`: Python `hex()`
+ - [x] `int()`: Python `int()`
+ - [x] `str()`: Python `str()`
  - [ ] `unbinary()`
  - [ ] `unhex()`
 
 ### String Functions
 
-- [ ] `join()`
+- [x] `join()`: Python builtin `str.join()`
 - [ ] `match()`
 - [ ] `matchAll()`
 - [ ] `nf()`
@@ -61,8 +61,8 @@
 
 ### Array Functions
 
-- [ ] `append()`
-- [ ] `arrayCopy()`
+- [x] `append()`: Python builtin `list.append()`
+- [x] `arrayCopy()` Python standard library: `copy.copy()`, `copy.deepcopy()`
 - [ ] `concat()`
 - [ ] `expand()`
 - [ ] `reverse()`
@@ -81,11 +81,11 @@
 
 - [ ] `arc()`
 - [ ] `ellipse()`
-- [ ] `line()`
-- [ ] `point()`
-- [ ] `quad()`
-- [ ] `rect()`
-- [ ] `triangle()`
+- [x] `line()`
+- [x] `point()`
+- [x] `quad()`
+- [x] `rect()`
+- [x] `triangle()`
 
 ### Curves
 
@@ -216,18 +216,18 @@
 ## Transform
 
 - [ ] `applyMatrix()`
-- [ ] `popMatrix()`
 - [ ] `printMatrix()`
-- [ ] `pushMatrix()`
 - [ ] `resetMatrix()`
-- [ ] `rotate()`
-- [ ] `rotateX()`
-- [ ] `rotateY()`
-- [ ] `rotateZ()`
-- [ ] `scale()`
-- [ ] `shearX()`
-- [ ] `shearY()`
-- [ ] `translate()`
+- [x] `popMatrix()`: not required.
+- [x] `pushMatrix()`: `core.transforms.push_matrix()` this is a context manager and hence, requires no equivalent `popMatrix`
+- [x] `rotate()`: `core.transforms.rotate()`
+- [x] `rotateX()`: `core.transforms.rotate_x()`
+- [x] `rotateY()`: `core.transforms.rotate_y()`
+- [x] `rotateZ()`: `core.transforms.rotate_z()`
+- [x] `scale()`: `core.transforms.scale()`
+- [x] `shearX()`: `core.transforms.shear_x()`
+- [x] `shearY()`: `core.transforms.shear_y()`
+- [x] `translate()`: `core.transforms.translate()`
 
 ## Lights, Camera
 
@@ -277,10 +277,10 @@
 - [ ] `background()`
 - [ ] `clear()`
 - [ ] `colorMode()`
-- [ ] `fill()`
-- [ ] `noFill()`
-- [ ] `noStroke()`
-- [ ] `stroke()`
+- [x] `fill()`
+- [x] `noFill()`
+- [x] `noStroke()`
+- [x] `stroke()`
 
 ### Creating & Reading
 
@@ -366,7 +366,7 @@
 
 ## Math
 
-- [ ] `PVector`
+- [x] `PVector`: `pmath.vector.Vector`
 
 ### Calculation
 
@@ -411,8 +411,8 @@
 
 ## Constants
 
-- [ ] `HALF_PI`
-- [ ] `PI`
-- [ ] `QUARTER_PI`
-- [ ] `TAU`
-- [ ] `TWO_PI`
+- [x] `HALF_PI`: `pmath.HALF_PI`
+- [x] `PI`: `pmath.PI`
+- [x] `QUARTER_PI`: `pmath.QUARTER_PI`
+- [x] `TAU`: `pmath.TAU`
+- [x] `TWO_PI`: `pmath.TWO_PI`
