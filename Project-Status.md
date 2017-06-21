@@ -37,7 +37,7 @@
 
  - [x] `binary()`: Python `bin()`
  - [x] `boolean()`: Python `bool()`
- - [-] `byte()`: There's `str.encode()` to convert a str to a byte string, but for other cases, do we really need this?
+ - [x] `byte()`: There's `str.encode()` to convert a str to a byte string, but for other cases, do we really need a special `byte()` function?
  - [x] `char()`: Python `chr()`
  - [x] `float()`: Python `float()`
  - [x] `hex()`: Python `hex()`
