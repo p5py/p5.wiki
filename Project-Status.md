@@ -1,13 +1,13 @@
 ## Structure
 
-- [ ] `draw()`
+- [x] `draw()`
 - [x] `exit()`: Python builtin `exit()`
 - [ ] `loop()`
 - [ ] `noLoop()`
 - [ ] `popStyle()`
 - [ ] `pushStyle()`
 - [ ] `redraw()`
-- [ ] `setup()`
+- [x] `setup()`
 - [ ] `thread()`
 
 ## Environment
@@ -15,21 +15,21 @@
 - [ ] `cursor()`
 - [ ] `delay()`
 - [ ] `displayDensity()`
-- [ ] `focused`
-- [ ] `frameCount`
+- [x] `focused`
+- [x] `frameCount`
 - [ ] `frameRate()`
 - [ ] `frameRate`
 - [ ] `fullScreen()`
-- [ ] `height`
+- [x] `height`
 - [ ] `noCursor()`
 - [ ] `noSmooth()`
 - [ ] `pixelDensity()`
 - [ ] `pixelHeight`
 - [ ] `pixelWidth`
 - [ ] `settings()`
-- [ ] `size()`
+- [x] `size()`
 - [ ] `smooth()`
-- [ ] `width`
+- [x] `width`
 
 ## Data
 
@@ -132,26 +132,26 @@
 ### Mouse
 
 - [ ] `mouseButton`
-- [ ] `mouseClicked()`
-- [ ] `mouseDragged()`
-- [ ] `mouseMoved()`
-- [ ] `mousePressed()`
-- [ ] `mousePressed`
-- [ ] `mouseReleased()`
-- [ ] `mouseWheel()`
-- [ ] `mouseX`
-- [ ] `mouseY`
-- [ ] `pmouseX`
-- [ ] `pmouseY`
+- [x] `mouseClicked()`
+- [x] `mouseDragged()`
+- [x] `mouseMoved()`
+- [x] `mousePressed()`
+- [x] `mousePressed`
+- [x] `mouseReleased()`
+- [x] `mouseWheel()`
+- [x] `mouseX`
+- [x] `mouseY`
+- [x] `pmouseX`
+- [x] `pmouseY`
 
 ### Keyboard
 
 - [ ] `key`
 - [ ] `keyCode`
-- [ ] `keyPressed()`
+- [x] `keyPressed()`
 - [ ] `keyPressed`
-- [ ] `keyReleased()`
-- [ ] `keyTyped()`
+- [x] `keyReleased()`
+- [x] `keyTyped()`
 
 
 ### Files
@@ -186,9 +186,11 @@
 
 ### Text Area
 
-- [ ] `print()`
-- [ ] `printArray()`
-- [ ] `println()`
+- [x] `print()`
+- [x] `printArray()`
+- [x] `println()`
+
+Python's default `print()` is powerful enough for all three of these :)
 
 ### Image
 
@@ -274,7 +276,7 @@
 
 ### Setting
 
-- [ ] `background()`
+- [x] `background()`
 - [ ] `clear()`
 - [ ] `colorMode()`
 - [x] `fill()`
