@@ -146,10 +146,10 @@
 
 ### Keyboard
 
-- [ ] `key`
-- [ ] `keyCode`
+- [x] `key`
+- [x] `keyCode`
 - [x] `keyPressed()`
-- [ ] `keyPressed`
+- [x] `keyPressed`
 - [x] `keyReleased()`
 - [x] `keyTyped()`
 
@@ -368,39 +368,41 @@ Python's default `print()` is powerful enough for all three of these :)
 
 ## Math
 
+A lot of these are available inside the `math` standard library.
+
 - [x] `PVector`: `pmath.vector.Vector`
 
 ### Calculation
 
-- [ ] `abs()`
-- [ ] `ceil()`
+- [x] `abs()`
+- [x] `ceil()`
 - [ ] `constrain()`
 - [ ] `dist()`
 - [ ] `exp()`
-- [ ] `floor()`
+- [x] `floor()`
 - [ ] `lerp()`
-- [ ] `log()`
+- [x] `log()`
 - [ ] `mag()`
 - [ ] `map()`
-- [ ] `max()`
-- [ ] `min()`
+- [x] `max()`
+- [x] `min()`
 - [ ] `norm()`
-- [ ] `pow()`
-- [ ] `round()`
-- [ ] `sq()`
+- [x] `pow()`
+- [x] `round()`
+- [x] `sq()`
 - [ ] `sqrt()`
 
 ### Trigonometry
 
-- [ ] `acos()`
-- [ ] `asin()`
-- [ ] `atan()`
-- [ ] `atan2()`
-- [ ] `cos()`
-- [ ] `degrees()`
-- [ ] `radians()`
-- [ ] `sin()`
-- [ ] `tan()`
+- [x] `acos()`
+- [x] `asin()`
+- [x] `atan()`
+- [x] `atan2()`
+- [x] `cos()`
+- [x] `degrees()`
+- [x] `radians()`
+- [x] `sin()`
+- [x] `tan()`
 
 ### Random
 
