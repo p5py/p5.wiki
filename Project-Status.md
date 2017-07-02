@@ -2,11 +2,11 @@
 
 - [x] `draw()`
 - [x] `exit()`: Python builtin `exit()`
-- [ ] `loop()`
-- [ ] `noLoop()`
-- [ ] `popStyle()`
-- [ ] `pushStyle()`
-- [ ] `redraw()`
+- [x] `loop()`
+- [x] `noLoop()`
+- [x] `popStyle()`
+- [x] `pushStyle()`
+- [x] `redraw()`
 - [x] `setup()`
 - [ ] `thread()`
 
@@ -18,7 +18,7 @@
 - [x] `focused`
 - [x] `frameCount`
 - [ ] `frameRate()`
-- [ ] `frameRate`
+- [x] `frameRate`
 - [ ] `fullScreen()`
 - [x] `height`
 - [ ] `noCursor()`
