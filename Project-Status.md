@@ -12,7 +12,7 @@
 
 ## Environment
 
-- [ ] `cursor()`
+- [x] `cursor()`
 - [ ] `delay()`
 - [ ] `displayDensity()`
 - [x] `focused`
@@ -21,7 +21,7 @@
 - [x] `frameRate`
 - [ ] `fullScreen()`
 - [x] `height`
-- [ ] `noCursor()`
+- [x] `noCursor()`
 - [ ] `noSmooth()`
 - [ ] `pixelDensity()`
 - [ ] `pixelHeight`
@@ -80,7 +80,7 @@
 ### 2D Primitives
 
 - [ ] `arc()`
-- [ ] `ellipse()`
+- [x] `ellipse()`
 - [x] `line()`
 - [x] `point()`
 - [x] `quad()`
@@ -89,15 +89,15 @@
 
 ### Curves
 
-- [ ] `bezier()`
-- [ ] `bezierDetail()`
-- [ ] `bezierPoint()`
-- [ ] `bezierTangent()`
-- [ ] `curve()`
-- [ ] `curveDetail()`
-- [ ] `curvePoint()`
-- [ ] `curveTangent()`
-- [ ] `curveTightness()`
+- [x] `bezier()`
+- [x] `bezierDetail()`
+- [x] `bezierPoint()`
+- [x] `bezierTangent()`
+- [x] `curve()`
+- [x] `curveDetail()`
+- [x] `curvePoint()`
+- [x] `curveTangent()`
+- [x] `curveTightness()`
 
 ### 3D Primitives
 
@@ -107,8 +107,8 @@
 
 ### Attributes
 
-- [ ] `ellipseMode()`
-- [ ] `rectMode()`
+- [x] `ellipseMode()`
+- [x] `rectMode()`
 - [ ] `strokeCap()`
 - [ ] `strokeJoin()`
 - [ ] `strokeWeight()`
@@ -131,7 +131,7 @@
 
 ### Mouse
 
-- [ ] `mouseButton`
+- [x] `mouseButton`
 - [x] `mouseClicked()`
 - [x] `mouseDragged()`
 - [x] `mouseMoved()`
@@ -147,7 +147,7 @@
 ### Keyboard
 
 - [x] `key`
-- [x] `keyCode`
+- [ ] `keyCode`
 - [x] `keyPressed()`
 - [x] `keyPressed`
 - [x] `keyReleased()`
